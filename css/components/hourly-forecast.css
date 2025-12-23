@@ -1,0 +1,187 @@
+/* Hourly Forecast Component */
+
+.hourly-forecast-section {
+    margin-bottom: var(--spacing-xl);
+}
+
+.hourly-forecast-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.hourly-forecast {
+    display: flex;
+    gap: var(--spacing-sm);
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: var(--spacing-sm) 0;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+
+    /* Hide scrollbar but keep functionality */
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border) transparent;
+}
+
+.hourly-forecast::-webkit-scrollbar {
+    height: 6px;
+}
+
+.hourly-forecast::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.hourly-forecast::-webkit-scrollbar-thumb {
+    background-color: var(--color-border);
+    border-radius: var(--radius-sm);
+}
+
+.hourly-forecast::-webkit-scrollbar-thumb:hover {
+    background-color: var(--color-accent);
+}
+
+/* Hourly Card */
+.hourly-card {
+    flex: 0 0 auto;
+    min-width: 80px;
+    background-color: var(--color-bg-card);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-md);
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+    transition: all var(--transition-base);
+    border: 1px solid transparent;
+}
+
+.hourly-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--color-accent);
+}
+
+.hourly-card.current {
+    background-color: var(--color-accent);
+    color: white;
+    border-color: var(--color-accent);
+}
+
+.hourly-time {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--spacing-xs);
+}
+
+.hourly-card.current .hourly-time {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.hourly-icon {
+    width: 40px;
+    height: 40px;
+    margin: var(--spacing-xs) auto;
+}
+
+.hourly-temp {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-primary);
+    margin: var(--spacing-xs) 0;
+}
+
+.hourly-card.current .hourly-temp {
+    color: white;
+}
+
+.hourly-details {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: var(--spacing-xs);
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+}
+
+.hourly-card.current .hourly-details {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.hourly-detail {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+.hourly-detail svg {
+    width: 12px;
+    height: 12px;
+}
+
+/* Scroll indicators */
+.hourly-forecast-container::before,
+.hourly-forecast-container::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 40px;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0;
+    transition: opacity var(--transition-base);
+}
+
+.hourly-forecast-container::before {
+    left: 0;
+    background: linear-gradient(to right, var(--color-bg-primary), transparent);
+}
+
+.hourly-forecast-container::after {
+    right: 0;
+    background: linear-gradient(to left, var(--color-bg-primary), transparent);
+}
+
+.hourly-forecast-container.has-scroll-left::before,
+.hourly-forecast-container.has-scroll-right::after {
+    opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    .hourly-card {
+        min-width: 70px;
+        padding: var(--spacing-sm);
+    }
+
+    .hourly-icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .hourly-temp {
+        font-size: var(--font-size-lg);
+    }
+}
+
+/* Loading skeleton */
+.skeleton-hourly {
+    display: flex;
+    gap: var(--spacing-sm);
+    overflow: hidden;
+}
+
+.skeleton-hourly-card {
+    flex: 0 0 auto;
+    min-width: 80px;
+    height: 160px;
+    background-color: var(--color-bg-card);
+    border-radius: var(--radius-lg);
+}
+
+@media (max-width: 640px) {
+    .skeleton-hourly-card {
+        min-width: 70px;
+        height: 140px;
+    }
+}

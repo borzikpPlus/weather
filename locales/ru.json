@@ -1,0 +1,128 @@
+{
+  "app": {
+    "title": "SkyWeather",
+    "description": "Приложение прогноза погоды"
+  },
+  "header": {
+    "search_placeholder": "Поиск города...",
+    "theme_light": "Светлая",
+    "theme_dark": "Темная",
+    "theme_system": "Системная",
+    "my_location": "Моё местоположение"
+  },
+  "weather": {
+    "current": "Текущая погода",
+    "forecast": "Прогноз на 7 дней",
+    "hourly": "Почасовой прогноз",
+    "detailed_hourly": "Детальный почасовой прогноз",
+    "feels_like": "Ощущается как",
+    "humidity": "Влажность",
+    "wind_speed": "Ветер",
+    "wind": "Ветер",
+    "wind_direction": "Направление ветра",
+    "pressure": "Давление",
+    "visibility": "Видимость",
+    "uv_index": "УФ-индекс",
+    "uv_low": "Низкий",
+    "uv_moderate": "Средний",
+    "uv_high": "Высокий",
+    "air_quality": "Качество воздуха",
+    "sunrise": "Восход",
+    "sunset": "Закат",
+    "precipitation": "Осадки",
+    "precip_prob": "Вероятность осадков",
+    "precip_amount": "Количество осадков",
+    "time": "Время",
+    "temperature": "Температура",
+    "coordinates": "Координаты",
+    "timezone": "Часовой пояс",
+    "sun_moon": "Солнце и Луна",
+    "details": "Детали"
+  },
+  "days": {
+    "monday": "Понедельник",
+    "tuesday": "Вторник",
+    "wednesday": "Среда",
+    "thursday": "Четверг",
+    "friday": "Пятница",
+    "saturday": "Суббота",
+    "sunday": "Воскресенье",
+    "mon": "Пн",
+    "tue": "Вт",
+    "wed": "Ср",
+    "thu": "Чт",
+    "fri": "Пт",
+    "sat": "Сб",
+    "sun": "Вс"
+  },
+  "months": {
+    "january": "Январь",
+    "february": "Февраль",
+    "march": "Март",
+    "april": "Апрель",
+    "may": "Май",
+    "june": "Июнь",
+    "july": "Июль",
+    "august": "Август",
+    "september": "Сентябрь",
+    "october": "Октябрь",
+    "november": "Ноябрь",
+    "december": "Декабрь"
+  },
+  "favorites": {
+    "title": "Избранные города",
+    "add": "Добавить в избранное",
+    "remove": "Удалить из избранного",
+    "max_reached": "Достигнут максимум (10 городов)",
+    "already_exists": "Город уже в избранном",
+    "empty": "Нет избранных городов",
+    "added": "Добавлено в избранное",
+    "removed": "Удалено из избранного"
+  },
+  "map": {
+    "title": "Интерактивная карта",
+    "click_for_weather": "Нажмите на карту для просмотра погоды",
+    "show_weather": "Показать погоду",
+    "layers": {
+      "precipitation": "Осадки",
+      "clouds": "Облака",
+      "wind": "Ветер",
+      "temperature": "Темп.",
+      "pressure": "Давление"
+    }
+  },
+  "search": {
+    "placeholder": "Поиск города...",
+    "searching": "Поиск...",
+    "no_results": "Города не найдены",
+    "recent": "Недавние"
+  },
+  "errors": {
+    "city_not_found": "Город не найден",
+    "network_error": "Ошибка сети. Проверьте подключение к интернету",
+    "api_error": "Ошибка API. Попробуйте позже",
+    "geolocation_denied": "Доступ к геолокации запрещен",
+    "geolocation_unavailable": "Геолокация недоступна",
+    "geolocation_timeout": "Время ожидания геолокации истекло",
+    "geolocation_error": "Ошибка определения местоположения",
+    "geolocation_not_supported": "Геолокация не поддерживается вашим браузером",
+    "geolocation_permission_denied": "Вы запретили доступ к вашему местоположению",
+    "loading_error": "Не удалось загрузить данные о погоде",
+    "search_error": "Ошибка поиска. Попробуйте еще раз",
+    "unknown_error": "Произошла неизвестная ошибка"
+  },
+  "loading": {
+    "weather": "Загрузка погоды...",
+    "location": "Определение местоположения...",
+    "please_wait": "Пожалуйста, подождите"
+  },
+  "units": {
+    "celsius": "°C",
+    "fahrenheit": "°F",
+    "meters_per_second": "м/с",
+    "kilometers_per_hour": "км/ч",
+    "hectopascals": "гПа",
+    "kilometers": "км",
+    "percent": "%"
+  }
+}

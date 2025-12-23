@@ -1,0 +1,285 @@
+/* Weather Info Cards Component */
+
+.weather-info-section {
+    margin-bottom: var(--spacing-xl);
+}
+
+.weather-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+/* Info Card */
+.info-card {
+    background-color: var(--color-bg-card);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.info-card-title {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-md);
+}
+
+/* Sun/Moon Widget */
+.sun-moon-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.sun-moon-row {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.sun-moon-item {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-sm);
+    background-color: var(--color-bg-secondary);
+    border-radius: var(--radius-md);
+}
+
+.sun-moon-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    flex-shrink: 0;
+}
+
+.sun-icon {
+    background: linear-gradient(135deg, #FDB813 0%, #F59E0B 100%);
+}
+
+.moon-icon {
+    background: linear-gradient(135deg, #60A5FA 0%, #3B82F6 100%);
+}
+
+.sun-moon-info {
+    flex: 1;
+}
+
+.sun-moon-label {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+    display: block;
+}
+
+.sun-moon-time {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-primary);
+}
+
+/* Moon Phase */
+.moon-phase {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-sm);
+    background-color: var(--color-bg-secondary);
+    border-radius: var(--radius-md);
+}
+
+.moon-phase-icon {
+    font-size: 32px;
+}
+
+.moon-phase-text {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+}
+
+/* UV Index */
+.uv-index {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-sm);
+    background-color: var(--color-bg-secondary);
+    border-radius: var(--radius-md);
+}
+
+.uv-value {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+    padding: var(--spacing-xs) var(--spacing-md);
+    border-radius: var(--radius-md);
+    color: white;
+}
+
+.uv-low {
+    background-color: #10B981;
+}
+
+.uv-moderate {
+    background-color: #F59E0B;
+}
+
+.uv-high {
+    background-color: #EF4444;
+}
+
+.uv-label {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+}
+
+/* Details Grid */
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-sm);
+}
+
+.detail-item-card {
+    background-color: var(--color-bg-secondary);
+    padding: var(--spacing-sm);
+    border-radius: var(--radius-md);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.detail-item-card .label {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+}
+
+.detail-item-card .value {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-primary);
+}
+
+.detail-item-card .icon {
+    width: 16px;
+    height: 16px;
+    color: var(--color-accent);
+    margin-bottom: 4px;
+}
+
+/* Hourly Table */
+.hourly-table-section {
+    margin-bottom: var(--spacing-xl);
+}
+
+.hourly-table-container {
+    overflow-x: auto;
+    background-color: var(--color-bg-card);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-md);
+    -webkit-overflow-scrolling: touch;
+}
+
+.hourly-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--font-size-sm);
+}
+
+.hourly-table th {
+    background-color: var(--color-bg-secondary);
+    color: var(--color-text-secondary);
+    font-weight: var(--font-weight-medium);
+    padding: var(--spacing-sm);
+    text-align: left;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.hourly-table th:first-child {
+    border-top-left-radius: var(--radius-lg);
+}
+
+.hourly-table th:last-child {
+    border-top-right-radius: var(--radius-lg);
+}
+
+.hourly-table td {
+    padding: var(--spacing-sm);
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-text-primary);
+}
+
+.hourly-table tr:last-child td {
+    border-bottom: none;
+}
+
+.hourly-table tr:hover {
+    background-color: var(--color-bg-secondary);
+}
+
+.hourly-table .time-cell {
+    font-weight: var(--font-weight-semibold);
+    white-space: nowrap;
+}
+
+.hourly-table .temp-cell {
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-accent);
+}
+
+.hourly-table .icon-cell {
+    text-align: center;
+}
+
+.hourly-table .icon-cell img {
+    width: 32px;
+    height: 32px;
+    vertical-align: middle;
+}
+
+.hourly-table .wind-cell {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.wind-direction {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .weather-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sun-moon-row {
+        flex-direction: column;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hourly-table {
+        font-size: var(--font-size-xs);
+    }
+
+    .hourly-table th,
+    .hourly-table td {
+        padding: var(--spacing-xs);
+    }
+
+    .hourly-table .icon-cell img {
+        width: 24px;
+        height: 24px;
+    }
+}

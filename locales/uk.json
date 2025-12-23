@@ -1,0 +1,128 @@
+{
+  "app": {
+    "title": "SkyWeather",
+    "description": "Застосунок прогнозу погоди"
+  },
+  "header": {
+    "search_placeholder": "Пошук міста...",
+    "theme_light": "Світла",
+    "theme_dark": "Темна",
+    "theme_system": "Системна",
+    "my_location": "Моє місцезнаходження"
+  },
+  "weather": {
+    "current": "Поточна погода",
+    "forecast": "Прогноз на 7 днів",
+    "hourly": "Погодинний прогноз",
+    "detailed_hourly": "Детальний погодинний прогноз",
+    "feels_like": "Відчувається як",
+    "humidity": "Вологість",
+    "wind_speed": "Вітер",
+    "wind": "Вітер",
+    "wind_direction": "Напрямок вітру",
+    "pressure": "Тиск",
+    "visibility": "Видимість",
+    "uv_index": "УФ-індекс",
+    "uv_low": "Низький",
+    "uv_moderate": "Помірний",
+    "uv_high": "Високий",
+    "air_quality": "Якість повітря",
+    "sunrise": "Схід сонця",
+    "sunset": "Захід сонця",
+    "precipitation": "Опади",
+    "precip_prob": "Ймовірність опадів",
+    "precip_amount": "Кількість опадів",
+    "time": "Час",
+    "temperature": "Температура",
+    "coordinates": "Координати",
+    "timezone": "Часовий пояс",
+    "sun_moon": "Сонце та Місяць",
+    "details": "Деталі"
+  },
+  "days": {
+    "monday": "Понеділок",
+    "tuesday": "Вівторок",
+    "wednesday": "Середа",
+    "thursday": "Четвер",
+    "friday": "П'ятниця",
+    "saturday": "Субота",
+    "sunday": "Неділя",
+    "mon": "Пн",
+    "tue": "Вт",
+    "wed": "Ср",
+    "thu": "Чт",
+    "fri": "Пт",
+    "sat": "Сб",
+    "sun": "Нд"
+  },
+  "months": {
+    "january": "Січень",
+    "february": "Лютий",
+    "march": "Березень",
+    "april": "Квітень",
+    "may": "Травень",
+    "june": "Червень",
+    "july": "Липень",
+    "august": "Серпень",
+    "september": "Вересень",
+    "october": "Жовтень",
+    "november": "Листопад",
+    "december": "Грудень"
+  },
+  "favorites": {
+    "title": "Обрані міста",
+    "add": "Додати до обраного",
+    "remove": "Видалити з обраного",
+    "max_reached": "Досягнуто максимум (10 міст)",
+    "already_exists": "Місто вже в обраному",
+    "empty": "Немає обраних міст",
+    "added": "Додано до обраного",
+    "removed": "Видалено з обраного"
+  },
+  "map": {
+    "title": "Інтерактивна карта",
+    "click_for_weather": "Натисніть на карту для перегляду погоди",
+    "show_weather": "Показати погоду",
+    "layers": {
+      "precipitation": "Опади",
+      "clouds": "Хмари",
+      "wind": "Вітер",
+      "temperature": "Темп.",
+      "pressure": "Тиск"
+    }
+  },
+  "search": {
+    "placeholder": "Пошук міста...",
+    "searching": "Пошук...",
+    "no_results": "Міста не знайдено",
+    "recent": "Нещодавні"
+  },
+  "errors": {
+    "city_not_found": "Місто не знайдено",
+    "network_error": "Помилка мережі. Перевірте підключення до інтернету",
+    "api_error": "Помилка API. Спробуйте пізніше",
+    "geolocation_denied": "Доступ до геолокації заборонено",
+    "geolocation_unavailable": "Геолокація недоступна",
+    "geolocation_timeout": "Час очікування геолокації минув",
+    "geolocation_error": "Помилка визначення місцезнаходження",
+    "geolocation_not_supported": "Геолокація не підтримується вашим браузером",
+    "geolocation_permission_denied": "Ви заборонили доступ до вашого місцезнаходження",
+    "loading_error": "Не вдалося завантажити дані про погоду",
+    "search_error": "Помилка пошуку. Спробуйте ще раз",
+    "unknown_error": "Сталася невідома помилка"
+  },
+  "loading": {
+    "weather": "Завантаження погоди...",
+    "location": "Визначення місцезнаходження...",
+    "please_wait": "Будь ласка, зачекайте"
+  },
+  "units": {
+    "celsius": "°C",
+    "fahrenheit": "°F",
+    "meters_per_second": "м/с",
+    "kilometers_per_hour": "км/год",
+    "hectopascals": "гПа",
+    "kilometers": "км",
+    "percent": "%"
+  }
+}

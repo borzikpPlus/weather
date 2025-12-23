@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SkyWeather - современное приложение для прогноза погоды">
+    <title>SkyWeather - Прогноз погоды</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/components/header.css">
+    <link rel="stylesheet" href="css/components/search.css">
+    <link rel="stylesheet" href="css/components/current-weather.css">
+    <link rel="stylesheet" href="css/components/forecast.css">
+    <link rel="stylesheet" href="css/components/hourly-forecast.css">
+    <link rel="stylesheet" href="css/components/weather-info.css">
+    <link rel="stylesheet" href="css/components/favorites.css">
+    <link rel="stylesheet" href="css/components/map.css">
+    <link rel="stylesheet" href="css/components/loader.css">
+
+    <!-- Leaflet CSS (для карты) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <circle cx="16" cy="16" r="6" fill="currentColor"/>
+                        <path d="M16 4v4M16 24v4M28 16h-4M8 16H4M24.5 7.5l-2.8 2.8M10.3 21.7l-2.8 2.8M24.5 24.5l-2.8-2.8M10.3 10.3L7.5 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <h1 class="logo-text" data-i18n="app.title">SkyWeather</h1>
+                </div>
+
+                <div class="header-controls">
+                    <!-- Language Switcher -->
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang-option="ru" aria-label="Русский">RU</button>
+                        <button class="lang-btn" data-lang-option="en" aria-label="English">EN</button>
+                        <button class="lang-btn" data-lang-option="uk" aria-label="Українська">UK</button>
+                    </div>
+
+                    <!-- Theme Switcher -->
+                    <div class="theme-switcher">
+                        <button class="theme-btn active" data-theme-option="light" aria-label="Светлая тема" title="Светлая тема">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <circle cx="10" cy="10" r="4" fill="currentColor"/>
+                                <path d="M10 2v2M10 16v2M18 10h-2M4 10H2M15.5 4.5l-1.4 1.4M5.9 14.1l-1.4 1.4M15.5 15.5l-1.4-1.4M5.9 5.9L4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <button class="theme-btn" data-theme-option="dark" aria-label="Темная тема" title="Темная тема">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M17 11.5A7.5 7.5 0 018.5 3 7.5 7.5 0 018 18a7.5 7.5 0 009-6.5z" fill="currentColor"/>
+                            </svg>
+                        </button>
+                        <button class="theme-btn" data-theme-option="system" aria-label="Системная тема" title="Системная тема">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <rect x="2" y="3" width="16" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
+                                <path d="M2 12h16M7 17h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Search Section -->
+            <section class="search-section">
+                <div class="search-container">
+                    <button class="geolocation-btn" aria-label="Использовать мое местоположение" title="Моё местоположение">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <circle cx="10" cy="10" r="3" fill="currentColor"/>
+                            <circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="2"/>
+                            <path d="M10 2v2M10 16v2M18 10h-2M4 10H2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                    <input
+                        type="text"
+                        class="search-input"
+                        placeholder="Поиск города..."
+                        data-i18n="header.search_placeholder"
+                        aria-label="Поиск города"
+                    >
+                    <button class="search-btn" aria-label="Поиск">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12.5 12.5l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                    <div class="autocomplete-list"></div>
+                </div>
+            </section>
+
+            <!-- Weather Content -->
+            <div class="weather-layout">
+                <!-- Current Weather -->
+                <section class="current-weather-section">
+                    <div class="current-weather" id="current-weather">
+                        <!-- Will be filled by JavaScript -->
+                    </div>
+                </section>
+
+                <!-- Favorites Sidebar -->
+                <aside class="favorites-sidebar">
+                    <div class="favorites-header">
+                        <h2 data-i18n="favorites.title">Избранные города</h2>
+                        <button class="close-favorites-btn" aria-label="Закрыть">×</button>
+                    </div>
+                    <div class="favorites-list" id="favorites-list">
+                        <!-- Will be filled by JavaScript -->
+                    </div>
+                </aside>
+            </div>
+
+            <!-- Weather Info Cards -->
+            <section class="weather-info-section">
+                <div class="weather-info-grid">
+                    <!-- Sun/Moon Widget -->
+                    <div class="info-card sun-moon-card">
+                        <h3 class="info-card-title" data-i18n="weather.sun_moon">Солнце и Луна</h3>
+                        <div class="sun-moon-content" id="sun-moon-widget">
+                            <!-- Will be filled by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Additional Info -->
+                    <div class="info-card details-card">
+                        <h3 class="info-card-title" data-i18n="weather.details">Детали</h3>
+                        <div class="details-grid" id="weather-details">
+                            <!-- Will be filled by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Hourly Forecast Section -->
+            <section class="hourly-forecast-section">
+                <h2 class="section-title" data-i18n="weather.hourly">Почасовой прогноз</h2>
+                <div class="hourly-forecast-container">
+                    <div class="hourly-forecast" id="hourly-forecast">
+                        <!-- Will be filled by JavaScript -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Detailed Hourly Table -->
+            <section class="hourly-table-section">
+                <h2 class="section-title" data-i18n="weather.detailed_hourly">Детальный почасовой прогноз</h2>
+                <div class="hourly-table-container">
+                    <table class="hourly-table" id="hourly-table">
+                        <!-- Will be filled by JavaScript -->
+                    </table>
+                </div>
+            </section>
+
+            <!-- Forecast Section -->
+            <section class="forecast-section">
+                <h2 class="section-title" data-i18n="weather.forecast">Прогноз на 7 дней</h2>
+                <div class="forecast" id="forecast">
+                    <!-- Will be filled by JavaScript -->
+                </div>
+            </section>
+
+            <!-- Map Section -->
+            <section class="map-section">
+                <div class="map-header">
+                    <h2 class="section-title" data-i18n="map.title">Интерактивная карта</h2>
+                    <div class="map-layer-controls">
+                        <button class="layer-btn" data-layer="precipitation" title="Осадки">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" fill="currentColor"/>
+                            </svg>
+                            <span data-i18n="map.layers.precipitation">Осадки</span>
+                        </button>
+                        <button class="layer-btn" data-layer="clouds" title="Облачность">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" fill="currentColor"/>
+                            </svg>
+                            <span data-i18n="map.layers.clouds">Облака</span>
+                        </button>
+                        <button class="layer-btn" data-layer="wind" title="Ветер">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <span data-i18n="map.layers.wind">Ветер</span>
+                        </button>
+                        <button class="layer-btn" data-layer="temperature" title="Температура">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z" fill="currentColor"/>
+                            </svg>
+                            <span data-i18n="map.layers.temperature">Темп.</span>
+                        </button>
+                    </div>
+                </div>
+                <div id="map" class="map-container"></div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 SkyWeather. Powered by OpenWeatherMap</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Favorites Toggle -->
+    <button class="open-favorites-btn" aria-label="Открыть избранное">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor"/>
+        </svg>
+    </button>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- App JS (ES6 Module) -->
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

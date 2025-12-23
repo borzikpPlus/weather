@@ -1,0 +1,128 @@
+{
+  "app": {
+    "title": "SkyWeather",
+    "description": "Weather forecast application"
+  },
+  "header": {
+    "search_placeholder": "Search city...",
+    "theme_light": "Light",
+    "theme_dark": "Dark",
+    "theme_system": "System",
+    "my_location": "My location"
+  },
+  "weather": {
+    "current": "Current weather",
+    "forecast": "7-day forecast",
+    "hourly": "Hourly forecast",
+    "detailed_hourly": "Detailed hourly forecast",
+    "feels_like": "Feels like",
+    "humidity": "Humidity",
+    "wind_speed": "Wind",
+    "wind": "Wind",
+    "wind_direction": "Wind direction",
+    "pressure": "Pressure",
+    "visibility": "Visibility",
+    "uv_index": "UV Index",
+    "uv_low": "Low",
+    "uv_moderate": "Moderate",
+    "uv_high": "High",
+    "air_quality": "Air quality",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "precipitation": "Precipitation",
+    "precip_prob": "Precipitation probability",
+    "precip_amount": "Precipitation amount",
+    "time": "Time",
+    "temperature": "Temperature",
+    "coordinates": "Coordinates",
+    "timezone": "Timezone",
+    "sun_moon": "Sun & Moon",
+    "details": "Details"
+  },
+  "days": {
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday",
+    "mon": "Mon",
+    "tue": "Tue",
+    "wed": "Wed",
+    "thu": "Thu",
+    "fri": "Fri",
+    "sat": "Sat",
+    "sun": "Sun"
+  },
+  "months": {
+    "january": "January",
+    "february": "February",
+    "march": "March",
+    "april": "April",
+    "may": "May",
+    "june": "June",
+    "july": "July",
+    "august": "August",
+    "september": "September",
+    "october": "October",
+    "november": "November",
+    "december": "December"
+  },
+  "favorites": {
+    "title": "Favorite cities",
+    "add": "Add to favorites",
+    "remove": "Remove from favorites",
+    "max_reached": "Maximum reached (10 cities)",
+    "already_exists": "City already in favorites",
+    "empty": "No favorite cities",
+    "added": "Added to favorites",
+    "removed": "Removed from favorites"
+  },
+  "map": {
+    "title": "Interactive map",
+    "click_for_weather": "Click on the map to view weather",
+    "show_weather": "Show weather",
+    "layers": {
+      "precipitation": "Rain",
+      "clouds": "Clouds",
+      "wind": "Wind",
+      "temperature": "Temp.",
+      "pressure": "Pressure"
+    }
+  },
+  "search": {
+    "placeholder": "Search city...",
+    "searching": "Searching...",
+    "no_results": "No cities found",
+    "recent": "Recent"
+  },
+  "errors": {
+    "city_not_found": "City not found",
+    "network_error": "Network error. Check your internet connection",
+    "api_error": "API error. Try again later",
+    "geolocation_denied": "Geolocation access denied",
+    "geolocation_unavailable": "Geolocation unavailable",
+    "geolocation_timeout": "Geolocation timeout",
+    "geolocation_error": "Error determining location",
+    "geolocation_not_supported": "Geolocation is not supported by your browser",
+    "geolocation_permission_denied": "You denied access to your location",
+    "loading_error": "Failed to load weather data",
+    "search_error": "Search error. Try again",
+    "unknown_error": "An unknown error occurred"
+  },
+  "loading": {
+    "weather": "Loading weather...",
+    "location": "Determining location...",
+    "please_wait": "Please wait"
+  },
+  "units": {
+    "celsius": "°C",
+    "fahrenheit": "°F",
+    "meters_per_second": "m/s",
+    "kilometers_per_hour": "km/h",
+    "hectopascals": "hPa",
+    "kilometers": "km",
+    "percent": "%"
+  }
+}

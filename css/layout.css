@@ -1,0 +1,126 @@
+/* Layout Styles */
+
+/* Container */
+.container {
+    width: 100%;
+    max-width: var(--container-max-width);
+    margin: 0 auto;
+    padding: 0 var(--container-padding);
+}
+
+/* Main Layout */
+.main {
+    min-height: calc(100vh - 200px);
+    padding: var(--spacing-xl) 0;
+    background-color: var(--color-bg-secondary);
+}
+
+/* Weather Layout - 2 Column (Main + Sidebar) */
+.weather-layout {
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: var(--spacing-xl);
+    margin-bottom: var(--spacing-xl);
+}
+
+/* Sections */
+.search-section,
+.current-weather-section,
+.forecast-section,
+.map-section {
+    margin-bottom: var(--spacing-xl);
+}
+
+.section-title {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-lg);
+}
+
+/* Forecast Grid */
+.forecast {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: var(--spacing-md);
+}
+
+/* Footer */
+.footer {
+    background-color: var(--color-bg-card);
+    border-top: 1px solid var(--color-border);
+    padding: var(--spacing-xl) 0;
+    text-align: center;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+/* Mobile Favorites Button - Hidden on Desktop */
+.open-favorites-btn {
+    display: none;
+}
+
+/* Responsive Design */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .weather-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .favorites-sidebar {
+        display: none;
+    }
+
+    .open-favorites-btn {
+        display: flex;
+        position: fixed;
+        bottom: var(--spacing-lg);
+        right: var(--spacing-lg);
+        width: 56px;
+        height: 56px;
+        border-radius: var(--radius-full);
+        background-color: var(--color-accent);
+        color: white;
+        box-shadow: var(--shadow-xl);
+        z-index: var(--z-fixed);
+        border: none;
+        padding: 0;
+    }
+
+    .open-favorites-btn:hover {
+        background-color: var(--color-accent-hover);
+    }
+
+    .forecast {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+    .container {
+        --container-padding: var(--spacing-sm);
+    }
+
+    .main {
+        padding: var(--spacing-lg) 0;
+    }
+
+    .section-title {
+        font-size: var(--font-size-xl);
+    }
+
+    .forecast {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+        gap: var(--spacing-sm);
+    }
+
+    .weather-layout,
+    .search-section,
+    .current-weather-section,
+    .forecast-section,
+    .map-section {
+        margin-bottom: var(--spacing-lg);
+    }
+}

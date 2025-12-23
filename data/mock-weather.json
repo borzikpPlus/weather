@@ -1,0 +1,109 @@
+{
+  "current": {
+    "city": "Киев",
+    "country": "UA",
+    "temp": 18,
+    "feelsLike": 16,
+    "description": "Облачно с прояснениями",
+    "icon": "04d",
+    "humidity": 65,
+    "windSpeed": 5.2,
+    "pressure": 1013,
+    "visibility": 10,
+    "uvIndex": 3,
+    "date": "2025-12-23T10:00:00",
+    "lat": 50.4501,
+    "lon": 30.5234
+  },
+  "forecast": [
+    {
+      "date": "2025-12-24",
+      "dayOfWeek": "Вт",
+      "tempMax": 20,
+      "tempMin": 12,
+      "icon": "02d",
+      "description": "Малооблачно",
+      "precipitation": 10
+    },
+    {
+      "date": "2025-12-25",
+      "dayOfWeek": "Ср",
+      "tempMax": 18,
+      "tempMin": 10,
+      "icon": "10d",
+      "description": "Дождь",
+      "precipitation": 80
+    },
+    {
+      "date": "2025-12-26",
+      "dayOfWeek": "Чт",
+      "tempMax": 15,
+      "tempMin": 8,
+      "icon": "09d",
+      "description": "Ливень",
+      "precipitation": 90
+    },
+    {
+      "date": "2025-12-27",
+      "dayOfWeek": "Пт",
+      "tempMax": 17,
+      "tempMin": 11,
+      "icon": "03d",
+      "description": "Переменная облачность",
+      "precipitation": 20
+    },
+    {
+      "date": "2025-12-28",
+      "dayOfWeek": "Сб",
+      "tempMax": 19,
+      "tempMin": 13,
+      "icon": "01d",
+      "description": "Ясно",
+      "precipitation": 0
+    },
+    {
+      "date": "2025-12-29",
+      "dayOfWeek": "Вс",
+      "tempMax": 21,
+      "tempMin": 14,
+      "icon": "01d",
+      "description": "Ясно",
+      "precipitation": 0
+    },
+    {
+      "date": "2025-12-30",
+      "dayOfWeek": "Пн",
+      "tempMax": 22,
+      "tempMin": 15,
+      "icon": "02d",
+      "description": "Малооблачно",
+      "precipitation": 5
+    }
+  ],
+  "favorites": [
+    {
+      "city": "Лондон",
+      "country": "GB",
+      "temp": 8,
+      "icon": "10d",
+      "lat": 51.5074,
+      "lon": -0.1278
+    },
+    {
+      "city": "Нью-Йорк",
+      "country": "US",
+      "temp": 2,
+      "icon": "13d",
+      "lat": 40.7128,
+      "lon": -74.0060
+    },
+    {
+      "city": "Токио",
+      "country": "JP",
+      "temp": 15,
+      "icon": "01d",
+      "lat": 35.6762,
+      "lon": 139.6503
+    }
+  ]
+}
